@@ -230,7 +230,6 @@ export function AppShell({ children }: { children: ReactNode }) {
         <footer className="border-t border-border bg-card px-4 py-2.5 text-[11px] text-muted-foreground xl:px-6">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span>Industrial Discovery &amp; Compliance Intelligence System · Restricted — Official Use Only</span>
-            <span className="tabular">Session SES-4471-A · Audit logging enabled · {SYSTEM.release}</span>
           </div>
         </footer>
       </div>
